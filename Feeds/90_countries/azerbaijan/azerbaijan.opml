@@ -122,7 +122,6 @@
     </outline>
     <outline text="Sports" title="Sports">
       <outline text="Football" title="Football">
-        <outline text="Flashscore - Rezultate Live" title="Flashscore - Rezultate Live" type="rss" xmlUrl="https://flashscore.blogspot.com/feeds/posts/default" description="Live sports scores and results for football, hockey, tennis, basketball, and more, with links to online betting sites." language="und" category="livescore,sports results,live scores,sports betting,football" feedmineSourceId="abf0a7bb92a95ce528f1028914ba471c33bf5769901ab2334507a066537a9cb7" feedmineTopic="Sports" feedmineSubcategory="Football" feedmineNature="current-sensitive" feedmineActivity="dormant" feedmineArticlesFetched="2" feedmineQualityScore="65" feedmineDefaultEnabled="false" feedmineMediaKind="text" htmlUrl="https://flashscore.blogspot.com/" feedmineLatestItemAt="2009-03-26 03:42:00-05" />
       </outline>
       <outline text="General Sports" title="General Sports">
       </outline>
