@@ -332,9 +332,9 @@
       "sha256": "a4680ac58cce1383b6a967048f4e3f1fdbf186b0a3ae430e9c14db659542db71"
     },
     {
-      "bytes": 167640,
+      "bytes": 168540,
       "path": "Feeds/90_countries/jamaica/jamaica.opml",
-      "sha256": "d566af0200c464d58dd7c6cb49b05298b6068849f12ae6899df68a6515a59774"
+      "sha256": "3591e0a7c34f36cc04ad0ae7a2cbb775acb0228b95072b84a3e24e995934de08"
     },
     {
       "bytes": 1461690,
@@ -592,9 +592,9 @@
       "sha256": "6ccaaf60cefeaaa6c6195474e3d7df9b99ec84a70bafc457f131a204460ae87f"
     }
   ],
-  "generatedAt": "2026-12-26T06:11:01Z",
-  "revision": 14,
+  "generatedAt": "2026-12-26T07:29:58Z",
+  "revision": 15,
   "schemaVersion": 1,
-  "signature": "3e627a892e14136b8dfa56dc5faf0959afec807f62d4ebce7ba72c8f9083e9225f753a92db39b4fd79ad5b91a600374ea7918fc66654ea234bef24b5ef143906",
-  "sourceCount": 77125
+  "signature": "",
+  "sourceCount": 77126
 }
