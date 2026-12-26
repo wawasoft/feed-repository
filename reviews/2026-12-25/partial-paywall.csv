@@ -1,0 +1,72 @@
+domain,source_id,reason
+abc.es,b00b8f53a1c2650606c100551deab5e6643b905c109cea188a4a69dc7cdeedf8,feed delivers full article text
+businessinsider.com,5e8ad580afd99bd6aad4eb4be29200d44fd8bbbb2a6fb50661e12ac785731033,feed delivers full article text
+corriere.it,4f1184089cc2c888921f99c8f532372ece9dc1d18d73814c229cca1964940b2e,partial; some tested articles paywalled after preview
+corriere.it,523e7d2dbc094e730eb67ba9e223625fe82dd74f331f3ea0e5dd37de97825a09,partial; some tested articles paywalled after preview
+elmundo.es,0da3b9cc8b8c0fa8d780db3ec44f920e2f385e8e6e6b01c855253810d89d0f2b,metered; full text visible with paywall metadata
+elpais.com,007bd97ab312e46ec272ebba58c91c5e0ab52d9bd6374abc31761eeddff1c7ec,metered/free quota; mixed free and blocked tested articles
+elpais.com,1cb5f7ec73e630092f16a2441442b79bd8b47b7aaf444529c6ac720ff0712161,metered/free quota; mixed free and blocked tested articles
+elpais.com,1e3731ecfa415db9e777ae2c37b06b4659eee55d4d85bb66078c2e54bfcaea82,metered/free quota; mixed free and blocked tested articles
+elpais.com,36cf95563f7b6e60b9bccfc3814233526ab232ffdb50695574ccc92f8e2d2e4a,metered/free quota; mixed free and blocked tested articles
+elpais.com,b8a442f4e7d1827a5387e2c3f9fc02077918e069843d5fd77ad2f152ed1498f6,metered/free quota; mixed free and blocked tested articles
+folha.uol.com.br,ce0d4980296ca1e291831099f983f57120dc8596b021c9c67eaba42debc82218,metered; mixed free and subscriber-marked tested articles
+foreignaffairs.com,a248fcf16221de87f9c160397f9574bceb69a0653f5999859779c8b5d3b9b00c,"some articles open/free, others subscriber-only"
+foreignpolicy.com,a130ff79233a1cd059f901140ac95cd4c499e38ee5ca5bfc5dd720076a6c956c,"some articles subscriber-only, others readable"
+ilsole24ore.com,62e5e08df8e5a5e5e3f4ed2c88b2cd06c025f2a96a05d446fce5437cf6538b2e,"partial; some tested articles stop with ""continua a leggere"" after preview"
+ilsole24ore.com,ac90311a12af5cbbcff3c80d516bfe4cb0ee99b9f76067b32990d90dc99bd107,"partial; some tested articles stop with ""continua a leggere"" after preview"
+ilsole24ore.com,f1cb12745c45dbf480a31bd53529a281941ae3965dae91f426b1f3a429c602ae,"partial; some tested articles stop with ""continua a leggere"" after preview"
+lanacion.com.ar,f6b99a3863ba37dd77893b4632969b7ccd0f7789893f9aa26a1fc6f7325afc1d,metered; 3 tested articles readable with subscribe banner
+latimes.com,39bd2198c748bae7d0297f473e65aa0a302136f216aa474fafa25f775979a2aa,metered; full text visible with paywall metadata
+latimes.com,c6d1cbc0efc3977f296916ea5175412615b9608d2afe1627c62e7b11cdab6245,metered; full text visible with paywall metadata
+lavanguardia.com,677dfe6633e123680458bb06f594e21ac2ee29c79be7af090990dda95ad49528,some paywall markers; 3 tested articles readable
+lavanguardia.com,c310e61699b8ac837cab3082dfb6f0b1635a0f0be489a01a352c7305a0f61eaa,some paywall markers; 3 tested articles readable
+lefigaro.fr,08fb6494f6af4d5db779854a79dc628bdc985b89ef5584a30ef16feba9da38a1,metered; tested articles readable with subscriber prompts
+lefigaro.fr,59ae7f3a38128d6def387ed14df2ce271216aa242036fc76894dcbe2fdd0fd66,metered; tested articles readable with subscriber prompts
+lemonde.fr,0a9f8b1f86bfeb1a76a95d9bc10b36613889971f32f7cf064e8619db6f352c6a,partial; tested articles showed ~1700-2000 char previews and some free articles
+lemonde.fr,67711717bb033a07c5c1855afaabaf455e0a737e4b2eac18fabbf58963679515,partial; tested articles showed ~1700-2000 char previews and some free articles
+lemonde.fr,7beabdf812fb3a01678640b6a6ba6a9de2c1623fac7162b8843e237053aad8a0,partial; tested articles showed ~1700-2000 char previews and some free articles
+lemonde.fr,852e23c28d3feb86360a3a402c70e37ff60a4c8d77b15bd810c5213f675327bb,partial; tested articles showed ~1700-2000 char previews and some free articles
+lemonde.fr,9ea2ad5db2172974b46a208ea2449f2e28fe2c8ad49756fac904c68d6258ea14,partial; tested articles showed ~1700-2000 char previews and some free articles
+lemonde.fr,ad8b63c50f944124f7238b1a55ec7962e99962631a9bc60e8c1eecdb6023df42,partial; tested articles showed ~1700-2000 char previews and some free articles
+lemonde.fr,b077fdba4d0764ba8882efe48455d797c96aab580bd7bdbfe95ac074c64cb551,partial; tested articles showed ~1700-2000 char previews and some free articles
+lemonde.fr,c3698e6e7785164594f42252b75c6f6bcffb0f0e275c33b7c6a375c0bca9d572,partial; tested articles showed ~1700-2000 char previews and some free articles
+lemonde.fr,c4240a3d2306ea26cd54242a1946efe30e08bdb68e3bce72abcb5e47aeda1e3a,partial; tested articles showed ~1700-2000 char previews and some free articles
+mediapart.fr,9bc8294720d7824f62118b2806371fcd5537258a0065864236b388c415e42925,"subscription-supported; tested articles readable (~900-1500 words), some reserved"
+mediapart.fr,a0b76eb7152f9e9cfc015df192e50218155832db7f47d879136e3b71ea979ed1,"subscription-supported; tested articles readable (~900-1500 words), some reserved"
+nationalpost.com,47248b7446fa1f62f8c020e002cdf82b270ad81828909c26b2692167b4318da8,"metered; 3 tested articles readable in browser, one with sign-in prompt"
+nationalpost.com,c468a27d18bd544b17f5a51a71b5f1168f5c995ed60e1858a213b48c4c73bbe5,"metered; 3 tested articles readable in browser, one with sign-in prompt"
+nationalpost.com,e98fb87a3650358b674514efaa2b91072d1867d4562517c5dff0ec0832c3ac92,"metered; 3 tested articles readable in browser, one with sign-in prompt"
+newyorker.com,43cf49fa0be6bc7407ebd2855c50f275cd776b5a560308116ec6935a4b888e6a,metered; 3 tested articles readable with paywall markers
+newyorker.com,663b6bc852105685e523656ccb54022ae91a3e02b46e4e96947a23f30301b508,metered; 3 tested articles readable with paywall markers
+newyorker.com,83ffec5a964b59c54688550e1bf8628fd616660f2e36dd45a82e6e71fd33853f,metered; 3 tested articles readable with paywall markers
+newyorker.com,87e7581a41e1378899ca69b723f636b3585eff07b7451b58be003ba217edc11f,metered; 3 tested articles readable with paywall markers
+nytimes.com,2ae90cf4102fa196fd0fc5265b03bbf04ecb60e10ef3d29fc16c2813f805053f,metered/free quota; 3 tested articles showed partial text (183-405 words) and subscriber prompts
+nytimes.com,762bfd9911ed2cdd97cdcadcf71667fc70928380a464e537174284c36695cc7a,metered/free quota; 3 tested articles showed partial text (183-405 words) and subscriber prompts
+nytimes.com,864e776dc2a676048015d881cf33772e80765c4499e363ffa317bb2772e04d81,metered/free quota; 3 tested articles showed partial text (183-405 words) and subscriber prompts
+nytimes.com,9dfe110b0027d7bcbab5be6f42f4512172747474b293449ea25eb5239885c7a2,metered/free quota; 3 tested articles showed partial text (183-405 words) and subscriber prompts
+nzz.ch,01f33fc9db129561c3e388a99148835e5b8eb4fee236c68677f300392ff68698,"partial; 3 tested articles readable, paywall metadata present"
+nzz.ch,08a441f8ebb0913259ecc388eaeeea403726f2cd25d0fd0933e5215e982b33ae,"partial; 3 tested articles readable, paywall metadata present"
+nzz.ch,1df505314d82c7faedda8e343a068c4f2198696f6b02654ba59ea14ff9382f69,"partial; 3 tested articles readable, paywall metadata present"
+nzz.ch,6481484c6e72eaea197b8e3610773dd742a216049eb8b4898f469af47dfde537,"partial; 3 tested articles readable, paywall metadata present"
+nzz.ch,af75f9a4947c7c696a06decc1def563a028bd49b8bbbe974d77106484b3b06ff,"partial; 3 tested articles readable, paywall metadata present"
+nzz.ch,b12d9482dd60e7620a4cff0747cb3769b1a87ae3fd8f9a77179708de93f02424,"partial; 3 tested articles readable, paywall metadata present"
+nzz.ch,bce9431aaac9a79f09185c6a05aeb89da4453b80bbab5bd86a181916d7e107f8,"partial; 3 tested articles readable, paywall metadata present"
+oglobo.globo.com,dc74b6353a7cfde7cdc9b435e724d7f034f91b8e5783fd96700ad484f695ebee,feed delivers full article text
+perfil.com,d7bed8bac900d7a376f9cceb61796f6f55e4c6a0f0dd433d9e75be2ebd35b3a7,metered; 3 tested articles readable with paywall markers
+scmp.com,7ab63b9e7d1be2adb05ce5247e2c808b311e64d4bcf8cad39650ee5e02921bc6,partial; tested articles varied from blocked preview to readable
+scmp.com,dd4c04a2242e92f881a781e158208d81a6d54da37e9a5dfb79833d080bdc2752,partial; tested articles varied from blocked preview to readable
+smh.com.au,2e6d7ca7ecdf8bbd25cf288a0bc841b5522e5df7133006fc744ef0f5f5182276,metered; full text visible with paywall metadata
+spiegel.de,02527fa8e0c766710c6c4002f028b617774582cb73f13904268121b4018e717f,"mixed; 1/3 tested article free, 2/3 behind Spiegel+ paywall"
+spiegel.de,b90585db2465cf9f93437210c7e0151f7d4f6e1b9904fba84ca244f63c706863,"mixed; 1/3 tested article free, 2/3 behind Spiegel+ paywall"
+spiegel.de,ff43ecca783a79d9ff0afd520fad1ee2befffac0b76e84274a9db3e3e87fb3cc,"mixed; 1/3 tested article free, 2/3 behind Spiegel+ paywall"
+stratechery.com,12b095abbc57019a5df4cbd57dadea933ec051cb94374cd5f61967173b311cbe,free weekly posts plus paid subscriber posts
+telegraph.co.uk,2b5c22c5adefd25740ae909375edc93e07550d31e803cdaad5e29041b2eee3b1,metered; 3 tested articles readable in browser (402 to automated requests)
+theage.com.au,db63c355a28717ea80d1ae829c57e513a508fb8da463b5aecba0a0ecce528a9c,metered; full text visible with paywall metadata
+theatlantic.com,08e3e8b10f60980e6af83e8c4b5240faf3b007a8539a80f0a715a321482a4b98,"metered; 3 tested articles readable, paywall markers present"
+theatlantic.com,8ac17b160937a997b9004c8cf8dfc2a8ec59911be61c280e42c050216998465f,"metered; 3 tested articles readable, paywall markers present"
+valor.globo.com,826d58b51a2e656f653196783fdbafdc6b31fd8a1f2ce012cf1f1b272f8a4f74,feed delivers full article text
+wired.com,ad01f6b5051a11ef0216a6af4d9d12ba0b069dbc78fdd76280a93580e3bf26f6,metered/free quota; 3 tested articles readable
+wired.com,bcd998793f0fea92822517f97a1e2ed7567dcd5c5a29c3f1412833a27528ad04,metered/free quota; 3 tested articles readable
+wired.com,df41c6803c3812af809b4b355f712b715e922c9b070677c8cf78ff83046b1383,metered/free quota; 3 tested articles readable
+wired.com,f81896a41ab668ee6c03da3cef22222818e292e3942266f8a66b3699154bdee3,metered/free quota; 3 tested articles readable
+zeit.de,4cfb831b58a3905608a97696e566c520eac2666b78d3af87676dfc07e18602a0,mixed; free news tickers plus subscriber-only Wochenende articles
