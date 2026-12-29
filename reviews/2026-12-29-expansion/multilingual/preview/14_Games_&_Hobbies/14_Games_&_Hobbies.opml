@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Games &amp; Hobbies</title>
+    <ownerName>Feedmine editorial curation</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Video Games" title="Video Games">
+      <outline text="Generacion Xbox" title="Generacion Xbox" type="rss" xmlUrl="https://generacionxbox.com/feed/" description="Xbox news, game updates and coverage of new releases and digital storefront offers." language="es" category="Xbox,console games,PC games" feedmineSourceId="037524edbc79b33a21577b04a00c6919458ecde767e1c5a08c664a6c6dd7eafd" feedmineTopic="Games &amp; Hobbies" feedmineSubcategory="Video Games" feedmineNature="periodic" feedmineActivity="prolific" feedmineArticlesFetched="30" feedmineQualityScore="78" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T17:16:43+00:00" />
+      <outline text="3DJuegos" title="3DJuegos" type="rss" xmlUrl="https://www.3djuegos.com/feedburner.xml" description="Gaming news, reviews and recommendations covering PlayStation and other platforms." language="es" category="video games,PlayStation,game reviews" feedmineSourceId="14e879253b5abaca53c0369e28347143f6b6b840d56f8e4a7ffcd8870e0fca4f" feedmineTopic="Games &amp; Hobbies" feedmineSubcategory="Video Games" feedmineNature="periodic" feedmineActivity="prolific" feedmineArticlesFetched="27" feedmineQualityScore="76" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T17:00:56+00:00" />
+      <outline text="Markon Review" title="Markon Review" type="rss" xmlUrl="https://markonreview.com/rss/" description="Weekly gaming digests and monthly selections of newly released titles." language="zh" category="video games,game releases,weekly roundups" feedmineSourceId="dbfc443a6ee26a0f12e8c169b8a25075ee0320b9654275abe2152c205c7f87a5" feedmineTopic="Games &amp; Hobbies" feedmineSubcategory="Video Games" feedmineNature="periodic" feedmineActivity="active" feedmineArticlesFetched="15" feedmineQualityScore="66" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-18T03:48:21+00:00" />
+      <outline text="NextN: ¡Actualidad Nintendo! ¡Todas las noticias Nintendo Switch!" title="NextN: ¡Actualidad Nintendo! ¡Todas las noticias Nintendo Switch!" type="rss" xmlUrl="https://www.nextn.es/feed/" description="Nintendo reporting and game reviews, including retrospectives on long-running series." language="es" category="Nintendo,game reviews,console games" feedmineSourceId="af569a10b24e6c81f90d44b10c2391bbdc7536c9e929719d30daa14856b293a6" feedmineTopic="Games &amp; Hobbies" feedmineSubcategory="Video Games" feedmineNature="periodic" feedmineActivity="active" feedmineArticlesFetched="10" feedmineQualityScore="66" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T11:00:51+00:00" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Entertainment</title>
+    <ownerName>Feedmine editorial curation</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Film &amp; Television" title="Film &amp; Television">
+      <outline text="CINEMA CEM ANOS DE LUZ" title="CINEMA CEM ANOS DE LUZ" type="rss" xmlUrl="https://cinemacemanosluz.blogspot.com/feeds/posts/default" description="Film retrospectives and viewing recommendations revisit older releases alongside current cinema." language="pt" category="cinema,film history,film criticism" feedmineSourceId="540cbda4353f3d8552c0f2178783f518f1f61d69a271c9d029d67f79ded40475" feedmineTopic="Entertainment" feedmineSubcategory="Film &amp; Television" feedmineNature="periodic" feedmineActivity="prolific" feedmineArticlesFetched="25" feedmineQualityScore="77" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-28T23:28:46.600000+00:00" />
+      <outline text="No es cine todo lo que reluce" title="No es cine todo lo que reluce" type="rss" xmlUrl="https://noescinetodoloquereluce.com/feed" description="Film and series coverage spanning theatrical releases, franchise news and streaming announcements." language="es" category="cinema,television,streaming" feedmineSourceId="66f0cbf5b1c0bc924bd341cd383fba7742aa64443c326beb50d7873999865c8e" feedmineTopic="Entertainment" feedmineSubcategory="Film &amp; Television" feedmineNature="periodic" feedmineActivity="active" feedmineArticlesFetched="11" feedmineQualityScore="67" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T14:16:03+00:00" />
+    </outline>
+  </body>
+</opml>

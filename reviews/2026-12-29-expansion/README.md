@@ -33,7 +33,7 @@ not a final decision. Matching items count distinct text samples, not views.
 - Other holds include prior host/title matches, access concerns, missing
   dates and invalid or ambiguous metadata. All are reviewable.
 - preview (2,053) is a conservative proposal. Only English text
-  progressed in this pass. No geographic assignments inferred from language.
+  progressed in this automated pass. See the manual supplement below. No geographic assignments inferred from language.
   The narrow vocabulary favors technology and several recurring genres.
   Tags and templated English descriptions need editorial review. A parsed
   feed does not prove free article access, originality or long-term availability.
@@ -57,3 +57,22 @@ sources, 913 pilot entries and 2,053 new proposals. The compiler and FTS
 both counted 79,147 entries with zero duplicates or invalid sources,
 118 files and SQLite quick_check ok. Both audits' explicit holds are
 excluded. This is a structural dry run, not the live catalog.
+
+## Multilingual supplement
+
+The CSVs above preserve the automatic decisions. multilingual/decisions.csv
+supersedes the hold decision for exactly 36 IDs. These are a subset of the
+same 72,569 inputs, not new attempts. An editorial pass compared publication
+titles and article headlines against repeated topic signals in Portuguese,
+Spanish and Chinese. Of 41 selected for English descriptions and tags, four
+remained possible aliases and one lacked sufficient distinct terms.
+The separate OPML supplement contains 8 Portuguese, 16 Spanish and 12
+Chinese sources. This is a targeted review, not a random sample.
+
+Together the two previews in this PR contain 2,089 entries. With #5 there
+are 3,002 proposed additions to the 76,181-source review tree. The public
+manifest is unchanged. The remaining 55,458 parseable sources still need
+evidence or review. No unchecked source is approved by this report.
+
+The final combined dry run produced 79,183 sources, placements and search
+rows, zero duplicates and zero invalid sources across 118 files.

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Sports</title>
+    <ownerName>Feedmine editorial curation</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Football" title="Football">
+      <outline text="InfoTimão" title="InfoTimão" type="rss" xmlUrl="https://www.infotimao.com.br/blog-feed.xml" description="Corinthians coverage including match updates, coaching decisions and developments across the club." language="pt" category="Corinthians,club news,football" feedmineSourceId="2c4f8e41997f7f0b09116f5686765e9d2a80ca6d7514e39418470adde0fe6154" feedmineTopic="Sports" feedmineSubcategory="Football" feedmineNature="periodic" feedmineActivity="prolific" feedmineArticlesFetched="20" feedmineQualityScore="75" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T04:26:01+00:00" />
+      <outline text="Meiocampo" title="Meiocampo" type="rss" xmlUrl="https://newsletter.meiocampo.net/feed" description="Stories from Brazilian club football history alongside reports on international qualifying campaigns." language="pt" category="football history,Brazilian football,World Cup qualifying" feedmineSourceId="0304a8df10a86c9e6dfc56ee1b67abc0fac20327d05617bd4b73342e0ee0eb02" feedmineTopic="Sports" feedmineSubcategory="Football" feedmineNature="periodic" feedmineActivity="prolific" feedmineArticlesFetched="20" feedmineQualityScore="75" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-25T16:10:01+00:00" />
+    </outline>
+  </body>
+</opml>

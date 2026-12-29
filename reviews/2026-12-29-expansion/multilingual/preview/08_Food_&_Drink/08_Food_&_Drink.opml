@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Food &amp; Drink</title>
+    <ownerName>Feedmine editorial curation</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Cooking &amp; Recipes" title="Cooking &amp; Recipes">
+      <outline text="Cocina fácil y sabrosa - Petitchef" title="Cocina fácil y sabrosa - Petitchef" type="rss" xmlUrl="https://www.petitchef.es/upload_data/rss/es/global.rss" description="Home recipes, vegetarian menus and explanations of common cooking problems." language="es" category="home cooking,vegetarian meals,kitchen techniques" feedmineSourceId="55dff622d2dfad95ff6c656fd204fb096237f1a0cc42bda8580b1a05eb96a250" feedmineTopic="Food &amp; Drink" feedmineSubcategory="Cooking &amp; Recipes" feedmineNature="evergreen" feedmineActivity="prolific" feedmineArticlesFetched="30" feedmineQualityScore="78" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T16:30:00+00:00" />
+      <outline text="Comidas Chilenas™" title="Comidas Chilenas™" type="rss" xmlUrl="https://comidaschilenas.com/feed/" description="Step-by-step recipes for Chilean dishes and other home cooking, including seafood and chicken preparations." language="es" category="Chilean cuisine,recipes,home cooking" feedmineSourceId="d4ffcae941881ad717d15d964ca94329725c1072c30dfa97edd48501baa3109b" feedmineTopic="Food &amp; Drink" feedmineSubcategory="Cooking &amp; Recipes" feedmineNature="periodic" feedmineActivity="prolific" feedmineArticlesFetched="24" feedmineQualityScore="77" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T17:15:16+00:00" />
+      <outline text="Receitas na Pressão" title="Receitas na Pressão" type="rss" xmlUrl="https://www.receitasnapressao.com.br/feeds/posts/default" description="Portuguese-language cooking tutorials covering rice dishes, salads and desserts, with video demonstrations." language="pt" category="pressure cooking,recipes,video tutorials" feedmineSourceId="d9cb6badb000bd29341d9ef6e4bfeee32c30d6bb5e11da0b1c898e35d7858ba5" feedmineTopic="Food &amp; Drink" feedmineSubcategory="Cooking &amp; Recipes" feedmineNature="periodic" feedmineActivity="prolific" feedmineArticlesFetched="25" feedmineQualityScore="77" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-16T12:00:00+00:00" />
+    </outline>
+  </body>
+</opml>

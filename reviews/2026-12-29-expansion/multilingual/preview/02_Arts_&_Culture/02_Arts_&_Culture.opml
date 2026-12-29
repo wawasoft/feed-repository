@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Arts &amp; Culture</title>
+    <ownerName>Feedmine editorial curation</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Books &amp; Literature" title="Books &amp; Literature">
+      <outline text="Las lecturas de Oscar" title="Las lecturas de Oscar" type="rss" xmlUrl="https://laslecturasdeoscar.blogspot.com/feeds/posts/default" description="Book reviews and reading notes on fiction, including historical novels." language="es" category="books,reading,fiction" feedmineSourceId="c131e09591ec35a5be56eb9c24dac94bec30db22a3921aa4a46a213e1ca0b95c" feedmineTopic="Arts &amp; Culture" feedmineSubcategory="Books &amp; Literature" feedmineNature="evergreen" feedmineActivity="prolific" feedmineArticlesFetched="25" feedmineQualityScore="74" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-27T14:29:49.797000+00:00" />
+      <outline text="Poémame – Revista abierta de poesía" title="Poémame – Revista abierta de poesía" type="rss" xmlUrl="https://revista.poemame.com/feed/" description="A literary magazine publishing poems and reflections on the practice of writing." language="es" category="poetry,creative writing,literary magazine" feedmineSourceId="63d15f8e87f35d0b885978b05b1c553bf679f039cf3007dcc2024e77b8ad4f59" feedmineTopic="Arts &amp; Culture" feedmineSubcategory="Books &amp; Literature" feedmineNature="evergreen" feedmineActivity="active" feedmineArticlesFetched="10" feedmineQualityScore="65" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T00:36:00+00:00" />
+    </outline>
+  </body>
+</opml>

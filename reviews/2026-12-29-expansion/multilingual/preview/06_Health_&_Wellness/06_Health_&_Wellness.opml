@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Health &amp; Wellness</title>
+    <ownerName>Feedmine editorial curation</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Medicine &amp; Public Health" title="Medicine &amp; Public Health">
+      <outline text="Medicina – Veja Saúde" title="Medicina – Veja Saúde" type="rss" xmlUrl="https://saude.abril.com.br/medicina/feed/" description="Health reporting on longevity, diabetes treatments and clinical questions about surgery and everyday activities." language="pt" category="medicine,public health,medical research" feedmineSourceId="19d10d9bc2f16bc75011eb97867f35541974f5a0f3aa72c7e8a2c4666b5dc91c" feedmineTopic="Health &amp; Wellness" feedmineSubcategory="Medicine &amp; Public Health" feedmineNature="periodic" feedmineActivity="active" feedmineArticlesFetched="10" feedmineQualityScore="68" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T15:00:09+00:00" />
+    </outline>
+  </body>
+</opml>
