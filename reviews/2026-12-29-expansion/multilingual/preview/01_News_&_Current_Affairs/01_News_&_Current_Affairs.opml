@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>News &amp; Current Affairs</title>
+    <ownerName>Feedmine editorial curation</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Politics &amp; Government" title="Politics &amp; Government">
+      <outline text="Electogrāfica · Encuestas y punto" title="Electogrāfica · Encuestas y punto" type="rss" xmlUrl="https://www.electografica.com/feeds/posts/default" description="Election results and opinion polls for Spain and other European countries, organized by constituency and polling agency." language="es" category="opinion polling,elections,electoral data" feedmineSourceId="7b2899c55388daf7ec6fc2e620e4cb4aae471d34a967a87cb94017dee8b26c3f" feedmineTopic="News &amp; Current Affairs" feedmineSubcategory="Politics &amp; Government" feedmineNature="current-sensitive" feedmineActivity="prolific" feedmineArticlesFetched="25" feedmineQualityScore="79" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T12:17:03.573000+00:00" />
+      <outline text="Democracia Política e novo Reformismo" title="Democracia Política e novo Reformismo" type="rss" xmlUrl="https://gilvanmelo.blogspot.com/feeds/posts/default" description="Portuguese-language opinion columns on Brazilian political life and international events." language="pt" category="Brazilian politics,opinion,international affairs" feedmineSourceId="c07940e66a612c928b8f26327079f63c8733c26b19e9df04918662e6566838e0" feedmineTopic="News &amp; Current Affairs" feedmineSubcategory="Politics &amp; Government" feedmineNature="current-sensitive" feedmineActivity="prolific" feedmineArticlesFetched="25" feedmineQualityScore="76" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T12:44:00+00:00" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,104 @@
+{
+  "second": {
+    "disagree": 20,
+    "fetch": 372,
+    "hold": 459,
+    "insufficient": 1087,
+    "metadata": 4,
+    "policy": 1,
+    "possible-alias": 1,
+    "preview": 56
+  },
+  "wave1": {
+    "access-review": 1,
+    "disagree": 48,
+    "fetch": 944,
+    "hold": 1048,
+    "insufficient": 2793,
+    "metadata": 7,
+    "policy": 4,
+    "preview": 155
+  },
+  "wave2": {
+    "access-review": 2,
+    "date": 2,
+    "disagree": 97,
+    "fetch": 2102,
+    "hold": 2143,
+    "insufficient": 5345,
+    "metadata": 13,
+    "policy": 6,
+    "possible-alias": 5,
+    "preview": 285
+  },
+  "wave3": {
+    "access-review": 1,
+    "date": 1,
+    "disagree": 124,
+    "fetch": 2044,
+    "hold": 2009,
+    "insufficient": 5513,
+    "metadata": 11,
+    "policy": 10,
+    "possible-alias": 8,
+    "preview": 279
+  },
+  "wave4": {
+    "access-review": 4,
+    "date": 2,
+    "disagree": 117,
+    "fetch": 2152,
+    "hold": 1975,
+    "insufficient": 5450,
+    "metadata": 22,
+    "policy": 8,
+    "possible-alias": 2,
+    "preview": 268
+  },
+  "wave5": {
+    "date": 3,
+    "disagree": 100,
+    "fetch": 2061,
+    "hold": 2072,
+    "insufficient": 5485,
+    "metadata": 15,
+    "policy": 3,
+    "possible-alias": 5,
+    "preview": 256
+  },
+  "wave6": {
+    "access-review": 4,
+    "disagree": 99,
+    "fetch": 2101,
+    "hold": 2045,
+    "insufficient": 5433,
+    "metadata": 16,
+    "policy": 7,
+    "possible-alias": 4,
+    "preview": 291
+  },
+  "wave7": {
+    "access-review": 1,
+    "date": 1,
+    "disagree": 110,
+    "fetch": 2070,
+    "hold": 2036,
+    "insufficient": 5436,
+    "metadata": 14,
+    "policy": 6,
+    "possible-alias": 6,
+    "preview": 320
+  },
+  "wave8": {
+    "access-review": 1,
+    "date": 1,
+    "disagree": 63,
+    "fetch": 1176,
+    "hold": 1135,
+    "insufficient": 3032,
+    "metadata": 8,
+    "policy": 5,
+    "possible-alias": 5,
+    "preview": 143
+  }
+}

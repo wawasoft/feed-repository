@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Education &amp; Knowledge</title>
+    <ownerName>Feedmine editorial curation</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Education" title="Education">
+      <outline text="Respeitar É Preciso!" title="Respeitar É Preciso!" type="rss" xmlUrl="https://respeitarepreciso.org.br/feed/" description="Resources for educators on conflict mediation, school relationships and human rights education." language="pt" category="schools,conflict mediation,human rights education" feedmineSourceId="73d1fd9936aaf145e21ee76753a55d0f3ee72e81a251d13534b849282addfcdb" feedmineTopic="Education &amp; Knowledge" feedmineSubcategory="Education" feedmineNature="evergreen" feedmineActivity="quiet" feedmineArticlesFetched="10" feedmineQualityScore="62" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-02-25T20:16:52+00:00" />
+    </outline>
+  </body>
+</opml>
