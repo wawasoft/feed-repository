@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Music &amp; Audio</title>
+    <ownerName>Feedmine editorial curation</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Music" title="Music">
+      <outline text="I Thought I Heard A Sound" title="I Thought I Heard A Sound" type="rss" xmlUrl="https://thasound.blogspot.com/feeds/posts/default" description="Music coverage follows artists, their recordings and performances. Topics include album, band, guitarist, music and vocalist." language="en" category="album,band,guitarist,music,vocalist" feedmineSourceId="5e5c3e74449e14a287fc6a7a0caad869a6755c4e93e076a6ee001c107322826e" feedmineTopic="Music &amp; Audio" feedmineSubcategory="Music" feedmineNature="periodic" feedmineActivity="active" feedmineArticlesFetched="25" feedmineQualityScore="84" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-03T17:00:00+00:00" />
+      <outline text="Simon Morel" title="Simon Morel" type="rss" xmlUrl="https://simonmorel.com/feed/" description="Music coverage follows artists, their recordings and performances. Topics include guitar, music, songs, single and rock." language="en" category="guitar,music,songs,single,rock" feedmineSourceId="66a5592a25c546ac72bb3a6604b4f8c185d4fd77d3d51b1c84cab0a1a392c8c6" feedmineTopic="Music &amp; Audio" feedmineSubcategory="Music" feedmineNature="periodic" feedmineActivity="active" feedmineArticlesFetched="10" feedmineQualityScore="77" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-10T20:27:00+00:00" />
+      <outline text="Inks &amp; Keys" title="Inks &amp; Keys" type="rss" xmlUrl="https://mairamartins.com/maira-pureblog/feed/" description="Music coverage follows artists, their recordings and performances. Topics include guitar, piano, music and songs." language="en" category="guitar,piano,music,songs" feedmineSourceId="eead578af8a3fea0bde3a6c9191d08c4455890c9704dbd493f5787874440a987" feedmineTopic="Music &amp; Audio" feedmineSubcategory="Music" feedmineNature="periodic" feedmineActivity="active" feedmineArticlesFetched="10" feedmineQualityScore="72" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-28T07:09:00+00:00" />
+      <outline text="Metal Insider" title="Metal Insider" type="rss" xmlUrl="https://metalinsider.net/feed" description="Music coverage follows artists, their recordings and performances. Topics include metal, albums and band." language="en" category="metal,albums,band" feedmineSourceId="812b00183b0390360888aca59870263b6e0e67869983f1d6277feba2b44fd5c2" feedmineTopic="Music &amp; Audio" feedmineSubcategory="Music" feedmineNature="periodic" feedmineActivity="active" feedmineArticlesFetched="10" feedmineQualityScore="68" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-25T12:47:09+00:00" />
+    </outline>
+  </body>
+</opml>
