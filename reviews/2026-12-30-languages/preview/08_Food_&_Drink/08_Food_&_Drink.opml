@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Food &amp; Drink</title>
+    <ownerName>Feedmine editorial curation</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Cooking &amp; Recipes" title="Cooking &amp; Recipes">
+      <outline text="メシ通 | ホットペッパーグルメ" title="メシ通 | ホットペッパーグルメ" type="rss" xmlUrl="https://www.hotpepper.jp/mesitsu/rss" description="Recipes and kitchen instructions show how to combine ingredients and prepare dishes at home. Topics include ingredients, recipe, bread, garlic and soup." language="ja" category="ingredients,recipe,bread,garlic,soup" feedmineSourceId="2e0f2952b533ad8196cc3dbac97f6c356b3585329451517db0a61b4a592f21a6" feedmineTopic="Food &amp; Drink" feedmineSubcategory="Cooking &amp; Recipes" feedmineNature="periodic" feedmineActivity="prolific" feedmineArticlesFetched="30" feedmineQualityScore="93" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-25T00:00:00+00:00" />
+      <outline text="kochzeit-magazin.de" title="kochzeit-magazin.de" type="rss" xmlUrl="https://kochzeit-magazin.de/feed/" description="Recipes and kitchen instructions show how to combine ingredients and prepare dishes at home. Topics include recipe, sauce, ingredients, pasta and soup." language="de" category="recipe,sauce,ingredients,pasta,soup" feedmineSourceId="b3c7ecc7a01a9eaa9c72cb2f00a362e3c821a18aa9593d5550181d74b868d26b" feedmineTopic="Food &amp; Drink" feedmineSubcategory="Cooking &amp; Recipes" feedmineNature="periodic" feedmineActivity="prolific" feedmineArticlesFetched="30" feedmineQualityScore="93" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-23T10:44:47+00:00" />
+      <outline text="Ricette – Cookist" title="Ricette – Cookist" type="rss" xmlUrl="https://www.cookist.it/ricette/feed/" description="Recipes and kitchen instructions show how to combine ingredients and prepare dishes at home. Topics include recipe, potatoes, flour, ingredients and pasta." language="it" category="recipe,potatoes,flour,ingredients,pasta" feedmineSourceId="5b410e0a888ad068ad3190eb601a8c687d6af6b56ab6708315d5f088fd41bfa3" feedmineTopic="Food &amp; Drink" feedmineSubcategory="Cooking &amp; Recipes" feedmineNature="current-sensitive" feedmineActivity="prolific" feedmineArticlesFetched="30" feedmineQualityScore="93" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T16:01:15+00:00" />
+      <outline text="Le Nid" title="Le Nid" type="rss" xmlUrl="https://lenid.ch/feed/" description="Recipes and kitchen instructions show how to combine ingredients and prepare dishes at home. Topics include ingredients, chocolate, garlic, recipe and flour." language="fr" category="ingredients,chocolate,garlic,recipe,flour" feedmineSourceId="b1800837bd58760feb9e88c85e0671a17ef194332a7ebcd653753422eb1fcecf" feedmineTopic="Food &amp; Drink" feedmineSubcategory="Cooking &amp; Recipes" feedmineNature="periodic" feedmineActivity="active" feedmineArticlesFetched="10" feedmineQualityScore="80" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-11-30T22:07:15+00:00" />
+    </outline>
+  </body>
+</opml>
