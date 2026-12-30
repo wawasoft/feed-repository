@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Arts &amp; Culture</title>
+    <ownerName>Feedmine editorial curation</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Books &amp; Literature" title="Books &amp; Literature">
+      <outline text="That Happy Reader 🇨🇦" title="That Happy Reader 🇨🇦" type="rss" xmlUrl="https://www.thathappyreader.ca/feed/" description="Readers will find discussions of books, their authors and the stories they tell. Topics include reading, books, fiction and novel." language="en" category="reading,books,fiction,novel" feedmineSourceId="888e16cd42299a06794ca1fc403bd47eb41aa966f901340b5a065f404c20de7b" feedmineTopic="Arts &amp; Culture" feedmineSubcategory="Books &amp; Literature" feedmineNature="periodic" feedmineActivity="active" feedmineArticlesFetched="10" feedmineQualityScore="74" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-29T12:00:00+00:00" />
+    </outline>
+    <outline text="Visual Arts" title="Visual Arts">
+      <outline text="photoartfromscience.com" title="photoartfromscience.com" type="rss" xmlUrl="https://www.photoartfromscience.com/blog-feed.xml" description="Photographers discuss shooting techniques and show how they approach individual images. Topics include Nikon, camera and lens." language="en" category="Nikon,camera,lens" feedmineSourceId="62793d117035f4fb4b8e01f5efde6ada32d3a72abc638218dce815f52ff66c20" feedmineTopic="Arts &amp; Culture" feedmineSubcategory="Visual Arts" feedmineNature="evergreen" feedmineActivity="prolific" feedmineArticlesFetched="20" feedmineQualityScore="78" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-18T22:10:40+00:00" />
+      <outline text="Canon Rumors" title="Canon Rumors" type="rss" xmlUrl="https://www.canonrumors.com/feed/" description="Photographers discuss shooting techniques and show how they approach individual images. Topics include camera, canon eos, lens and photography." language="en" category="camera,canon eos,lens,photography" feedmineSourceId="57a973aba05bf6e804deeda4890e3f9fceb2203c82a11424a8b920d4dc3f47a9" feedmineTopic="Arts &amp; Culture" feedmineSubcategory="Visual Arts" feedmineNature="current-sensitive" feedmineActivity="active" feedmineArticlesFetched="10" feedmineQualityScore="75" feedmineDefaultEnabled="true" feedmineMediaKind="text" feedmineLatestItemAt="2026-12-23T14:08:10+00:00" />
+    </outline>
+  </body>
+</opml>
